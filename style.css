@@ -1,0 +1,29 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+header{
+    background-color: black;
+    display: flex;
+}
+.garena img{
+    width: 50px;
+}
+.FFF {
+    display: flex;
+    justify-content:left;
+    align-items: center;
+    gap:10px ;
+}
+ul{
+    display: flex;
+    text-decoration: none;
+}
+.ff {
+    position: relative;
+    width: 500px;
+    height:200px;
+    border: 1px solid black; 
+}
+
